@@ -1,11 +1,21 @@
 # `password creator` Project
 ![icon](icon.png)
 
-we created a password creator 
-```python
-    for i in range(21):
-        point = random.randint(0,196) 
-        print(keyboard[point],end="")
+## Password Generator
+this is password generator that generate password and copy into your clipboard.
+
+## Install on Linux (Debian-based)
+```bash
+git clone https://github.com/arashmrmra/passcreator.git
+python3 -m venv venv
+source venv/bin/activate
+apt-get install xselect # If You are on X11
+apt-get install wl-clipboard # If You are on Wayland
+pip3 install -r requirements.txt
 ```
 
-![screenshot](picture.png)
+## Easy to Use
+You can just run `python main.py` if you are on Windows
+You can just run `python3 main.py` if you are on Linux
+
+![screenshot](screenshot.png)
