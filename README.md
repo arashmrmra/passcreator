@@ -3,7 +3,6 @@
 
 A lightweight Python password generator that creates a 25-character password and automatically copies it to your clipboard.
 
-![PassCreator icon](icon.png)
 
 ## Features
 
