@@ -15,7 +15,7 @@ pip3 install -r requirements.txt
 ```
 
 ## Easy to Use
-You can just run `python main.py` if you are on Windows And
+You can just run `python main.py` if you are on Windows OR
 You can just run `python3 main.py` if you are on Linux
 
 ![screenshot](screenshot.png)
